@@ -140,8 +140,8 @@ const CARD_DATA = [
   },
   {
     icon: "🧭",
-    title: "당신을 위한 AI 에이전트 가이드",
-    desc: "AI 에이전트 세팅부터 바이브코딩, 업무 자동화, 구글 연동, CLAUDE.md·Hooks 활용까지 한 번에 정리한 가이드를 제공합니다.",
+    title: "AI 에이전트 실습실",
+    desc: "코딩을 몰라도 따라 할 수 있는 AI 에이전트 실습 가이드. Claude Code 설치부터 웹사이트·PPT 만들기, 업무 자동화, 구글 연동, GitHub 협업, 서비스 운영까지 단계별로 다룹니다.",
     href: "https://ai-guide-01.vercel.app/",
     cats: ["report"],
     isActive: true,
